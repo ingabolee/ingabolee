@@ -5,7 +5,7 @@
 
 I build intelligent, data-driven systems through machine learning, statistical computing, algorithm engineering, and software development.
 
-**LinkedIN:** [github.com/ingabolee]([Lih Ingabo](https://www.linkedin.com/in/lih-ingabo/))
+**LinkedIN:** []([Lih Ingabo](https://www.linkedin.com/in/lih-ingabo/))
 
 ---
 
